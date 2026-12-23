@@ -7,14 +7,14 @@ configuration:
   newt_id:
     name: Newt ID
     description: >-
-      Trage hier die Newt ID ein die bei Erstellung der Seite angezeigt wird.
+      Trage hier die Newt ID ein, die bei Erstellung der Seite angezeigt wird.
   newt_secret:
     name: Newt Secret
     description: >-
-      Trage hier das Newt Secret ein das bei Erstellung der
+      Trage hier das Newt Secret ein, das bei Erstellung der
       Seite angezeigt wird.
   pangolin_endpoint:
     name: Pangolin Endpoint
     description: >-
-      Trage hier deinen Pangolin Endpoint ein, stelle sicher dass du die gnaze
+      Trage hier deinen Pangolin Endpoint ein, stelle sicher dass du die ganze
       URL einträgst (z.B. https://pangolin.example.com)

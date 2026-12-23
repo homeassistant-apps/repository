@@ -11,9 +11,9 @@ configuration:
   newt_secret:
     name: Newt Secret
     description: >-
-      Enter your Newt secret displayer after creating your site
+      Enter your Newt secret displayed after creating your site
   pangolin_endpoint:
     name: Pangolin Endpoint
     description: >-
-      Enter your Pangolin endpoint, make sure to enter de full URI
+      Enter your Pangolin endpoint, make sure to enter the full URI
       (e.g. https://pangolin.example.com)
