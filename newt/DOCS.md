@@ -37,6 +37,16 @@ Pangolin site.
 Set this option to the secret displayed after creating your
 Pangolin site.
 
+### Option: `disable_ssh`
+
+Newt starts a built-in SSH server by default, which can be reached on port 22
+of the site's tunnel address by Pangolin clients with access to a private
+resource on this site. Set this option to `true` to disable both this SSH
+server and Newt's SSH auth daemon, for example if you only use Newt to publish
+Home Assistant.
+
+This option is optional. By default, the SSH server stays enabled.
+
 ### Option: `log_level`
 
 The `log_level` option controls the level of log output by the addon and can

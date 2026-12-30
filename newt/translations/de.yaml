@@ -1,5 +1,9 @@
 ---
 configuration:
+  disable_ssh:
+    name: SSH deaktivieren
+    description: >-
+      Deaktiviert den in Newt integrierten SSH-Server.
   log_level:
     name: Log Level
     description: >-

@@ -1,5 +1,9 @@
 ---
 configuration:
+  disable_ssh:
+    name: Disable SSH
+    description: >-
+      Disables the SSH server built into Newt.
   log_level:
     name: Log Level
     description: >-
