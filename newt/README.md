@@ -13,7 +13,7 @@ tunnel client and TCP/UDP proxy, designed to securely expose private resources
 controlled by Pangolin. By using Newt, you don't need to manage complex
 WireGuard tunnels and NATing.
 
-[maintenance-shield]: https://img.shields.io/maintenance/yes/2026.svg
+[maintenance-shield]: https://img.shields.io/maintenance/yes/2027.svg
 [project-stage-shield]: https://img.shields.io/badge/project%20stage-production%20ready-brightgreen.svg
 [release-shield]: https://img.shields.io/badge/version-v1.1.0-blue.svg
 [release]: https://github.com/homeassistant-apps/app-newt/tree/v1.1.0
